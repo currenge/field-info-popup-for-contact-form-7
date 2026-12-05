@@ -1,0 +1,228 @@
+/* Field Info Popup for Contact Form 7: admin page styles. Logical properties keep the layout right in both directions. */
+
+.fipop-admin .fipop-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.fipop-admin .fipop-head h1 {
+	margin-inline-end: auto;
+}
+
+.fipop-admin .fipop-form-box {
+	margin: 20px 0;
+	padding: 4px 16px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.fipop-admin .fipop-table th,
+.fipop-admin .fipop-table td,
+.fipop-admin .fipop-rows th,
+.fipop-admin .fipop-rows td {
+	text-align: start;
+	vertical-align: top;
+}
+
+.fipop-admin .fipop-col-show {
+	width: 3em;
+}
+
+.fipop-admin .fipop-table textarea,
+.fipop-admin .fipop-table input[type="text"] {
+	width: 100%;
+}
+
+.fipop-admin .fipop-type {
+	color: #646970;
+}
+
+.fipop-admin .fipop-wrap-warning {
+	margin: 6px 0 0;
+	padding: 4px 8px;
+	border-inline-start: 4px solid #d63638;
+	background: #fcf0f1;
+}
+
+.fipop-admin .fipop-opts[hidden],
+.fipop-admin .fipop-rows label[hidden],
+.fipop-admin .fipop-rows td .screen-reader-text[hidden] {
+	display: none;
+}
+
+.fipop-admin .fipop-disclaimer {
+	padding: 8px 12px;
+	border-inline-start: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
+.fipop-admin .fipop-table tbody th {
+	font-weight: 400;
+}
+
+.fipop-admin .fipop-notice {
+	margin: 0 0 12px;
+}
+
+.fipop-admin .fipop-req-note {
+	display: block;
+	margin-top: 4px;
+}
+
+.fipop-admin .fipop-req-note[hidden] {
+	display: none;
+}
+
+.fipop-admin .fipop-remove-row:disabled {
+	color: #a7aaad;
+	cursor: default;
+}
+
+/* Long words (for example a label without spaces) wrap instead of widening the table.
+   WordPress sets word-wrap: break-word on every element of .widefat, which does not shrink a table cell. */
+.fipop-admin .fipop-table tbody th,
+.fipop-admin .fipop-table tbody th *,
+.fipop-admin .fipop-rows td,
+.fipop-admin .fipop-rows td *,
+.fipop-admin .fipop-form-box h2,
+.fipop-admin .fipop-notice p {
+	overflow-wrap: anywhere;
+}
+
+.fipop-admin .fipop-add-row:disabled {
+	cursor: default;
+}
+
+/* Tabs. */
+.fipop-admin .fipop-tabs {
+	margin-bottom: 12px;
+}
+
+/* Popup appearance preview: the same box as the popup on the site. */
+.fipop-admin .fipop-preview {
+	padding: 16px;
+	background: rgba(30, 30, 30, 0.87);
+	border-radius: 4px;
+}
+
+.fipop-admin .fipop-preview-dialog {
+	box-sizing: border-box;
+	max-width: 500px;
+	margin: 0 auto;
+	padding: 24px;
+	background: #fffbcc;
+	color: #1e1e1e;
+	border-radius: 4px;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.fipop-admin .fipop-preview-title {
+	margin: 0 0 8px;
+	font-size: 1.15em;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.fipop-admin .fipop-preview-body {
+	margin: 0;
+}
+
+/* Help tab. */
+.fipop-admin .fipop-help {
+	max-width: 960px;
+}
+
+.fipop-admin .fipop-help p,
+.fipop-admin .fipop-help li {
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.fipop-admin .fipop-help-toc ol {
+	margin-inline-start: 1.5em;
+}
+
+.fipop-admin .fipop-step {
+	margin: 24px 0;
+	padding: 4px 16px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.fipop-admin .fipop-shot {
+	margin: 12px 0 0;
+}
+
+.fipop-admin .fipop-shot img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	border: 1px solid #dcdcde;
+}
+
+.fipop-admin .fipop-check-list {
+	margin-inline-start: 1.5em;
+	list-style: disc;
+	text-align: left;
+}
+
+/* Small screens: each field becomes a stacked block, and the hidden field labels become visible. */
+@media screen and (max-width: 782px) {
+	.fipop-admin .fipop-table thead,
+	.fipop-admin .fipop-rows thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.fipop-admin .fipop-table,
+	.fipop-admin .fipop-table tbody,
+	.fipop-admin .fipop-table tr,
+	.fipop-admin .fipop-table th,
+	.fipop-admin .fipop-table td,
+	.fipop-admin .fipop-rows,
+	.fipop-admin .fipop-rows tbody,
+	.fipop-admin .fipop-rows tr,
+	.fipop-admin .fipop-rows td {
+		display: block;
+		width: auto;
+		box-sizing: border-box;
+	}
+
+	.fipop-admin .fipop-table tr,
+	.fipop-admin .fipop-rows tr {
+		padding: 8px 0;
+		border-bottom: 1px solid #c3c4c7;
+	}
+
+	.fipop-admin .fipop-table td .screen-reader-text,
+	.fipop-admin .fipop-rows td .screen-reader-text {
+		position: static;
+		width: auto;
+		height: auto;
+		margin: 0 0 4px;
+		overflow: visible;
+		clip: auto;
+		clip-path: none;
+		display: block;
+		font-weight: 600;
+		/* WordPress sets word-wrap: normal !important on .screen-reader-text; a visible label must wrap. */
+		overflow-wrap: anywhere !important;
+	}
+
+	.fipop-admin .fipop-table input[type="text"],
+	.fipop-admin .fipop-table textarea,
+	.fipop-admin .fipop-rows input[type="text"],
+	.fipop-admin .fipop-rows select,
+	.fipop-admin .fipop-rows textarea {
+		width: 100%;
+		max-width: none;
+	}
+}
