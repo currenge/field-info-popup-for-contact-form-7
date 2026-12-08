@@ -1,0 +1,758 @@
+# Copyright (C) 2026 Currenge
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Field Info Popup for Contact Form 7 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/field-info-popup-"
+"for-contact-form-7\n"
+"POT-Creation-Date: 2026-12-05T19:59:04+00:00\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Hebrew\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: field-info-popup-for-contact-form-7\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: field-info-popup-for-contact-form-7.php:3 includes/class-fipop-admin.php:95
+#: includes/class-fipop-admin.php:96 includes/class-fipop-admin.php:153
+msgid "Field Info Popup for Contact Form 7"
+msgstr "Field Info Popup for Contact Form 7"
+
+#. Description of the plugin
+#: field-info-popup-for-contact-form-7.php:4
+msgid ""
+"Adds a small \"i\" information icon next to Contact Form 7 field labels. "
+"Clicking the icon opens an accessible popup with text you write in the admin."
+msgstr ""
+"מוסיף אייקון מידע קטן \"i\" ליד התוויות של שדות בתוסף Contact Form 7. לחיצה "
+"על האייקון פותחת חלון קופץ נגיש עם טקסט שכותבים בממשק הניהול."
+
+#. Author of the plugin
+#: field-info-popup-for-contact-form-7.php:9
+msgid "Currenge"
+msgstr "Currenge"
+
+#: includes/class-fipop-admin.php:129
+msgid "You do not have permission to view this page."
+msgstr "אין לך הרשאה לצפות בעמוד זה."
+
+#: includes/class-fipop-admin.php:170
+msgid "Contact Form 7 is not active. Activate it to use this plugin."
+msgstr "התוסף Contact Form 7 אינו פעיל. יש להפעיל אותו כדי להשתמש בתוסף זה."
+
+#: includes/class-fipop-admin.php:174
+msgid ""
+"Check the box next to a field to show an information icon next to its label. "
+"Then write the popup title and text."
+msgstr ""
+"סמנו את התיבה ליד שדה כדי להציג אייקון מידע ליד התווית שלו. לאחר מכן כתבו את "
+"הכותרת והטקסט של החלון הקופץ."
+
+#: includes/class-fipop-admin.php:175
+msgid "Use at your own risk."
+msgstr "השימוש על אחריותכם בלבד."
+
+#: includes/class-fipop-admin.php:175
+msgid ""
+"This plugin is free software, provided \"as is\", without warranty of any "
+"kind. The authors are not liable for any damage or loss that results from "
+"using it. Test it on a staging site and keep backups."
+msgstr ""
+"תוסף זה הוא תוכנה חופשית, המסופקת \"כמות שהיא\" (AS IS), ללא אחריות מכל סוג. "
+"המחברים אינם אחראים לכל נזק או אובדן הנובעים מהשימוש בו. בדקו אותו באתר "
+"בדיקה ושמרו גיבויים."
+
+#: includes/class-fipop-admin.php:179
+msgid "There are no Contact Form 7 forms yet. Create one below."
+msgstr "עדיין אין טפסים בתוסף Contact Form 7. אפשר ליצור טופס למטה."
+
+#: includes/class-fipop-admin.php:222
+msgid "Settings"
+msgstr "הגדרות"
+
+#: includes/class-fipop-admin.php:223 includes/class-fipop-help.php:187
+msgid "How it works"
+msgstr "איך זה עובד"
+
+#: includes/class-fipop-admin.php:225
+msgid "Page sections"
+msgstr "חלקי העמוד"
+
+#: includes/class-fipop-admin.php:268
+msgid "Switch the page language"
+msgstr "החלפת שפת העמוד"
+
+#: includes/class-fipop-admin.php:296
+msgid "Settings saved."
+msgstr "ההגדרות נשמרו."
+
+#: includes/class-fipop-admin.php:297
+msgid "The form was created in Contact Form 7."
+msgstr "הטופס נוצר בתוסף Contact Form 7."
+
+#: includes/class-fipop-admin.php:298
+msgid "The request was not valid. Nothing was changed."
+msgstr "הבקשה אינה תקינה. דבר לא שונה."
+
+#: includes/class-fipop-admin.php:299
+msgid "Add at least one field with a label."
+msgstr "יש להוסיף לפחות שדה אחד עם תווית."
+
+#: includes/class-fipop-admin.php:300
+msgid "The form could not be created."
+msgstr "לא ניתן היה ליצור את הטופס."
+
+#: includes/class-fipop-admin.php:301
+msgid "The form no longer exists in Contact Form 7. Nothing was saved."
+msgstr "הטופס כבר לא קיים בתוסף Contact Form 7. דבר לא נשמר."
+
+#: includes/class-fipop-admin.php:302
+msgid ""
+"This form was changed in another window or by another user after you opened "
+"this page, so nothing was saved. Reload the page and make your changes again."
+msgstr ""
+"הטופס שונה בחלון אחר או על ידי משתמש אחר אחרי שפתחתם את העמוד, ולכן דבר לא "
+"נשמר. טענו את העמוד מחדש ובצעו את השינויים שוב."
+
+#: includes/class-fipop-admin.php:303
+msgid ""
+"The form has too many fields for your server to receive in one request, so "
+"nothing was saved. Ask your host to raise the PHP setting max_input_vars."
+msgstr ""
+"בטופס יש יותר מדי שדות מכפי שהשרת מקבל בבקשה אחת, ולכן דבר לא נשמר. בקשו "
+"מספק האחסון להגדיל את הגדרת ה-PHP max_input_vars."
+
+#. translators: %s: language name.
+#: includes/class-fipop-admin.php:332
+#, php-format
+msgid "Form language: %s"
+msgstr "שפת הטופס: %s"
+
+#: includes/class-fipop-admin.php:332
+msgid "not set"
+msgstr "לא הוגדרה"
+
+#: includes/class-fipop-admin.php:334
+msgid "Edit in Contact Form 7"
+msgstr "עריכה בתוסף Contact Form 7"
+
+#. translators: %l: comma-separated list of field names.
+#: includes/class-fipop-admin.php:342
+msgid ""
+"Popup text is saved for fields that are no longer in this form: %l. It is "
+"not shown, and it will be removed when you save this form."
+msgstr ""
+"שמור טקסט חלון עבור שדות שכבר אינם בטופס: %l. הטקסט אינו מוצג, והוא יימחק "
+"כשתשמרו את הטופס."
+
+#: includes/class-fipop-admin.php:347
+msgid "This form has no fields with a label."
+msgstr "בטופס זה אין שדות עם תווית."
+
+#: includes/class-fipop-admin.php:356
+msgid ""
+"Allowed in the popup text: paragraphs, line breaks, bold, italic, lists and "
+"links."
+msgstr "מותר בטקסט החלון: פסקאות, ירידות שורה, הדגשה, נטוי, רשימות וקישורים."
+
+#: includes/class-fipop-admin.php:356
+msgid "Leave a blank line between paragraphs."
+msgstr "השאירו שורה ריקה בין פסקאות."
+
+#: includes/class-fipop-admin.php:358
+msgid "Icon"
+msgstr "אייקון"
+
+#: includes/class-fipop-admin.php:359
+msgid "Field"
+msgstr "שדה"
+
+#: includes/class-fipop-admin.php:360 includes/class-fipop-style.php:143
+msgid "Popup title"
+msgstr "כותרת החלון"
+
+#: includes/class-fipop-admin.php:361
+msgid "Popup text"
+msgstr "טקסט החלון"
+
+#: includes/class-fipop-admin.php:369
+msgid "Save"
+msgstr "שמירה"
+
+#. translators: %d: screen width in pixels.
+#: includes/class-fipop-admin.php:404
+#, php-format
+msgid ""
+"Warning: on a screen %d px wide, the label and the icon did not fit on one "
+"line. This can come from a long label or from the theme layout. You can "
+"shorten the label, adjust the theme, or turn off the icon."
+msgstr ""
+"אזהרה: במסך ברוחב %d פיקסלים, התווית והאייקון לא נכנסו בשורה אחת. הסיבה "
+"יכולה להיות תווית ארוכה או פריסת ערכת העיצוב. אפשר לקצר את התווית, להתאים את "
+"ערכת העיצוב או לבטל את האייקון."
+
+#. translators: %s: field label.
+#: includes/class-fipop-admin.php:412
+#, php-format
+msgid "Popup title for %s"
+msgstr "כותרת החלון עבור %s"
+
+#. translators: %s: field label.
+#: includes/class-fipop-admin.php:421
+#, php-format
+msgid "Popup text for %s"
+msgstr "טקסט החלון עבור %s"
+
+#: includes/class-fipop-admin.php:427
+msgid "The icon is not shown because the popup text is empty."
+msgstr "האייקון אינו מוצג כי טקסט החלון ריק."
+
+#: includes/class-fipop-admin.php:439
+msgid "Create a new form"
+msgstr "יצירת טופס חדש"
+
+#: includes/class-fipop-admin.php:441
+msgid ""
+"The form is saved in Contact Form 7. Edit it later in the Contact Form 7 "
+"editor."
+msgstr ""
+"הטופס נשמר בתוסף Contact Form 7. את העריכה בהמשך עושים בעורך של Contact Form "
+"7."
+
+#: includes/class-fipop-admin.php:445
+msgid "Form title"
+msgstr "שם הטופס"
+
+#: includes/class-fipop-admin.php:447
+msgid "Form language"
+msgstr "שפת הטופס"
+
+#. translators: %d: row number in the list of new fields. Keep the word used for "Remove".
+#: includes/class-fipop-admin.php:454 includes/class-fipop-admin.php:510
+#, php-format
+msgid "Remove field %d"
+msgstr "הסרה של שדה %d"
+
+#: includes/class-fipop-admin.php:455 includes/class-fipop-admin.php:488
+msgid "Field type"
+msgstr "סוג השדה"
+
+#: includes/class-fipop-admin.php:456 includes/class-fipop-admin.php:500
+msgid "Label"
+msgstr "תווית"
+
+#: includes/class-fipop-admin.php:457 includes/class-fipop-admin.php:502
+msgid "Required"
+msgstr "חובה"
+
+#: includes/class-fipop-admin.php:458 includes/class-fipop-admin.php:505
+msgid "Options (one per line)"
+msgstr "אפשרויות (אחת בכל שורה)"
+
+#: includes/class-fipop-admin.php:459 includes/class-fipop-admin.php:511
+msgid "Remove"
+msgstr "הסרה"
+
+#: includes/class-fipop-admin.php:468
+msgid "Add field"
+msgstr "הוספת שדה"
+
+#. translators: %d: maximum number of fields in one new form.
+#: includes/class-fipop-admin.php:470
+#, php-format
+msgid "A form can have up to %d fields."
+msgstr "טופס יכול לכלול עד %d שדות."
+
+#: includes/class-fipop-admin.php:471
+msgid ""
+"For a quiz, write each option as question|answer. A submit button is added "
+"when the list has none."
+msgstr ""
+"בשאלת אימות, כתבו כל אפשרות בצורה שאלה|תשובה. אם אין ברשימה כפתור שליחה, הוא "
+"יתווסף אוטומטית."
+
+#: includes/class-fipop-admin.php:472
+msgid "Create form"
+msgstr "יצירת הטופס"
+
+#: includes/class-fipop-admin.php:504
+msgid "Not available for this field type."
+msgstr "לא זמין לסוג שדה זה."
+
+#: includes/class-fipop-admin.php:553 includes/class-fipop-admin.php:668
+msgid "You do not have permission to do this."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#: includes/class-fipop-admin.php:558
+msgid "Untitled"
+msgstr "ללא שם"
+
+#: includes/class-fipop-cf7.php:134
+msgid "Text"
+msgstr "טקסט"
+
+#: includes/class-fipop-cf7.php:135
+msgid "Email"
+msgstr "אימייל"
+
+#: includes/class-fipop-cf7.php:136
+msgid "URL"
+msgstr "כתובת אתר"
+
+#: includes/class-fipop-cf7.php:137
+msgid "Phone"
+msgstr "טלפון"
+
+#: includes/class-fipop-cf7.php:138
+msgid "Number"
+msgstr "מספר"
+
+#: includes/class-fipop-cf7.php:139
+msgid "Range"
+msgstr "טווח"
+
+#: includes/class-fipop-cf7.php:140
+msgid "Date"
+msgstr "תאריך"
+
+#: includes/class-fipop-cf7.php:141
+msgid "Long text"
+msgstr "טקסט ארוך"
+
+#: includes/class-fipop-cf7.php:142
+msgid "Drop-down list"
+msgstr "רשימה נפתחת"
+
+#: includes/class-fipop-cf7.php:143
+msgid "Checkboxes"
+msgstr "תיבות סימון"
+
+#: includes/class-fipop-cf7.php:144
+msgid "Radio buttons"
+msgstr "כפתורי בחירה"
+
+#: includes/class-fipop-cf7.php:145
+msgid "Acceptance"
+msgstr "אישור תנאים"
+
+#: includes/class-fipop-cf7.php:146
+msgid "Quiz"
+msgstr "שאלת אימות"
+
+#: includes/class-fipop-cf7.php:147
+msgid "File upload"
+msgstr "העלאת קובץ"
+
+#: includes/class-fipop-cf7.php:148
+msgid "Hidden"
+msgstr "שדה מוסתר"
+
+#: includes/class-fipop-cf7.php:149
+msgid "Submit button"
+msgstr "כפתור שליחה"
+
+#: includes/class-fipop-cf7.php:163
+msgid "Contact Form 7 is not active."
+msgstr "התוסף Contact Form 7 אינו פעיל."
+
+#: includes/class-fipop-cf7.php:178 includes/class-fipop-cf7.php:216
+msgid "Submit"
+msgstr "שליחה"
+
+#: includes/class-fipop-cf7.php:239
+msgid "The form could not be saved."
+msgstr "לא ניתן היה לשמור את הטופס."
+
+#: includes/class-fipop-help.php:82
+msgid "Open the settings page"
+msgstr "פתיחת עמוד ההגדרות"
+
+#: includes/class-fipop-help.php:84
+msgid ""
+"In the WordPress admin, go to Settings > Field Info Popup for Contact Form "
+"7. Only administrators can open this page."
+msgstr ""
+"בממשק הניהול של וורדפרס, עברו אל הגדרות > Field Info Popup for Contact Form "
+"7. רק מנהלי האתר יכולים לפתוח את העמוד הזה."
+
+#: includes/class-fipop-help.php:90
+msgid "Create a form (optional)"
+msgstr "יצירת טופס (לא חובה)"
+
+#: includes/class-fipop-help.php:92
+msgid ""
+"If you do not have a Contact Form 7 form yet, use the \"Create a new form\" "
+"box at the bottom of the Settings tab. Choose the form language, add fields "
+"and click Create form."
+msgstr ""
+"אם עדיין אין לכם טופס בתוסף Contact Form 7, השתמשו בתיבה \"יצירת טופס חדש\" "
+"בתחתית הלשונית הגדרות. בחרו את שפת הטופס, הוסיפו שדות ולחצו על יצירת הטופס."
+
+#: includes/class-fipop-help.php:93
+msgid ""
+"The form is saved in Contact Form 7, and you edit it there later. You can "
+"skip this step if you already have forms."
+msgstr ""
+"הטופס נשמר בתוסף Contact Form 7, ואת העריכה בהמשך עושים שם. אם כבר יש לכם "
+"טפסים, אפשר לדלג על שלב זה."
+
+#: includes/class-fipop-help.php:99
+msgid "Choose fields and write the popup texts"
+msgstr "בחירת שדות וכתיבת הטקסטים של החלון"
+
+#: includes/class-fipop-help.php:101
+msgid ""
+"Each Contact Form 7 form has its own box on the Settings tab. Check the Icon "
+"box next to a field, then write the popup title and the popup text."
+msgstr ""
+"לכל טופס של Contact Form 7 יש תיבה משלו בלשונית הגדרות. סמנו את התיבה אייקון "
+"ליד שדה, ולאחר מכן כתבו את הכותרת ואת הטקסט של החלון הקופץ."
+
+#: includes/class-fipop-help.php:102
+msgid ""
+"The popup text can have paragraphs, line breaks, bold, italic, lists and "
+"links. The icon is shown only when the popup text is not empty."
+msgstr ""
+"טקסט החלון יכול לכלול פסקאות, ירידות שורה, הדגשה, נטוי, רשימות וקישורים. "
+"האייקון מוצג רק כשטקסט החלון אינו ריק."
+
+#: includes/class-fipop-help.php:108
+msgid "Save the form"
+msgstr "שמירת הטופס"
+
+#: includes/class-fipop-help.php:110
+msgid ""
+"Click Save under the form. A green message confirms that the settings were "
+"saved. Each form is saved on its own, so save every form that you change."
+msgstr ""
+"לחצו על שמירה מתחת לטופס. הודעה ירוקה מאשרת שההגדרות נשמרו. כל טופס נשמר "
+"בנפרד, ולכן יש לשמור כל טופס ששיניתם."
+
+#: includes/class-fipop-help.php:116
+msgid "Set the popup appearance"
+msgstr "הגדרת המראה של החלון הקופץ"
+
+#: includes/class-fipop-help.php:118
+msgid ""
+"In the Popup appearance box, choose a background color, and add CSS for the "
+"popup title and for the popup text, such as a color, a font size or a font "
+"weight."
+msgstr ""
+"בתיבה מראה החלון הקופץ, בחרו צבע רקע והוסיפו CSS לכותרת החלון ולטקסט החלון, "
+"למשל צבע, גודל גופן או עובי גופן."
+
+#: includes/class-fipop-help.php:119
+msgid ""
+"The preview shows the result before you save. Click Save appearance. The "
+"settings apply to every popup on the site."
+msgstr ""
+"התצוגה המקדימה מראה את התוצאה לפני השמירה. לחצו על שמירת המראה. ההגדרות חלות "
+"על כל החלונות הקופצים באתר."
+
+#: includes/class-fipop-help.php:125
+msgid "See the icons on your site"
+msgstr "צפייה באייקונים באתר"
+
+#: includes/class-fipop-help.php:127
+msgid ""
+"Open a page that shows the form. A small blue \"i\" icon appears right after "
+"the last word of the label of each chosen field, on the same line as the "
+"label."
+msgstr ""
+"פתחו עמוד שמוצג בו הטופס. אייקון \"i\" כחול וקטן מופיע מיד אחרי המילה "
+"האחרונה בתווית של כל שדה שנבחר, באותה שורה עם התווית."
+
+#: includes/class-fipop-help.php:133
+msgid "Open the popup"
+msgstr "פתיחת החלון הקופץ"
+
+#: includes/class-fipop-help.php:135
+msgid ""
+"Click or tap the icon, or move to it with the Tab key and press Enter or "
+"Space. The popup opens with your title and text."
+msgstr ""
+"לחצו או הקישו על האייקון, או עברו אליו במקש Tab והקישו Enter או רווח. החלון "
+"נפתח עם הכותרת והטקסט שכתבתם."
+
+#: includes/class-fipop-help.php:136
+msgid ""
+"Close it with the × button, with the Escape key, or with a click outside the "
+"box."
+msgstr "סגירת החלון: בכפתור ×, במקש Escape, או בלחיצה מחוץ לתיבה."
+
+#: includes/class-fipop-help.php:142
+msgid "Hebrew and right-to-left forms"
+msgstr "עברית וטפסים מימין לשמאל"
+
+#: includes/class-fipop-help.php:144
+msgid ""
+"When the Hebrew translation of the plugin is installed, click the עברית "
+"button at the top of this page to show the whole page in Hebrew, from right "
+"to left. Click English to switch back. The choice is saved for your user "
+"only."
+msgstr ""
+"כשהתרגום העברי של התוסף מותקן, לחצו על הכפתור עברית בראש העמוד כדי להציג את "
+"כל העמוד בעברית, מימין לשמאל. לחצו על English כדי לחזור לאנגלית. הבחירה "
+"נשמרת עבור המשתמש שלכם בלבד."
+
+#: includes/class-fipop-help.php:145
+msgid ""
+"A form whose language is Hebrew shows its icons and popups from right to "
+"left."
+msgstr ""
+"טופס ששפתו עברית מציג את האייקונים ואת החלונות הקופצים שלו מימין לשמאל."
+
+#: includes/class-fipop-help.php:151
+msgid "If the icon moves to a new line"
+msgstr "אם האייקון עובר לשורה חדשה"
+
+#: includes/class-fipop-help.php:153
+msgid ""
+"When you view a form while you are logged in as an administrator, the plugin "
+"checks whether the icon pushed the label onto a new line. Visitors never see "
+"this check."
+msgstr ""
+"כשצופים בטופס בזמן שמחוברים כמנהלי האתר, התוסף בודק אם האייקון דחף את התווית "
+"לשורה חדשה. מבקרים באתר אינם רואים את הבדיקה הזו."
+
+#: includes/class-fipop-help.php:154
+msgid ""
+"If it happened, the icon gets a red dashed outline on the site, and the "
+"Settings tab shows a warning next to the field with the screen width. "
+"Shorten the label or adjust the theme."
+msgstr ""
+"אם זה קרה, האייקון מקבל מסגרת אדומה מקווקוות באתר, והלשונית הגדרות מציגה "
+"אזהרה ליד השדה, עם רוחב המסך. קצרו את התווית או התאימו את ערכת העיצוב."
+
+#: includes/class-fipop-help.php:160
+msgid "Update the plugin by uploading a ZIP file"
+msgstr "עדכון התוסף בהעלאת קובץ ZIP"
+
+#: includes/class-fipop-help.php:162
+msgid ""
+"You do not need to delete the old version first. Go to Plugins > Add New "
+"Plugin > Upload Plugin, choose the new ZIP file and click Install Now."
+msgstr ""
+"אין צורך למחוק קודם את הגרסה הישנה. עברו אל תוספים > הוספת תוסף > העלאת "
+"תוסף, בחרו את קובץ ה-ZIP החדש ולחצו על התקנה."
+
+#: includes/class-fipop-help.php:163
+msgid ""
+"WordPress shows the current version and the uploaded version side by side. "
+"Click \"Replace current with uploaded\". Your popup texts and settings are "
+"kept."
+msgstr ""
+"וורדפרס מציגה את הגרסה הנוכחית ואת הגרסה שהועלתה זו לצד זו. לחצו על "
+"\"Replace current with uploaded\" (החלפת הגרסה הנוכחית בגרסה שהועלתה). "
+"הטקסטים וההגדרות שלכם נשמרים."
+
+#: includes/class-fipop-help.php:169
+msgid "Check the plugin files (MD5)"
+msgstr "בדיקת קובצי התוסף (MD5)"
+
+#: includes/class-fipop-help.php:171
+msgid ""
+"The File check box at the bottom of this tab compares the MD5 of each "
+"installed plugin file with the list that comes inside the ZIP file "
+"(checksums.json). When every file matches, the installed files are exactly "
+"the files of this version, and no file of an older version is left."
+msgstr ""
+"התיבה בדיקת קבצים בתחתית הלשונית הזו משווה את ה-MD5 של כל קובץ מותקן של "
+"התוסף לרשימה שמגיעה בתוך קובץ ה-ZIP (checksums.json). כשכל הקבצים תואמים, "
+"הקבצים המותקנים הם בדיוק הקבצים של גרסה זו, ולא נשאר אף קובץ של גרסה ישנה."
+
+#: includes/class-fipop-help.php:172
+msgid ""
+"A changed, missing or extra file is listed by name. The check runs on your "
+"server only and sends nothing out. To check the ZIP file itself before you "
+"upload it, compare its MD5 with the value published with the release."
+msgstr ""
+"קובץ ששונה, קובץ חסר או קובץ עודף מוצג בשמו. הבדיקה רצה בשרת שלכם בלבד ואינה "
+"שולחת דבר החוצה. כדי לבדוק את קובץ ה-ZIP עצמו לפני ההעלאה, השוו את ה-MD5 שלו "
+"לערך שפורסם עם הגרסה."
+
+#: includes/class-fipop-help.php:189
+msgid ""
+"The plugin adds a small information icon next to the labels of Contact Form "
+"7 fields that you choose. Clicking the icon opens a popup with a title and a "
+"text that you write on the Settings tab."
+msgstr ""
+"התוסף מוסיף אייקון מידע קטן ליד התוויות של שדות Contact Form 7 שתבחרו. לחיצה "
+"על האייקון פותחת חלון קופץ עם כותרת וטקסט שאתם כותבים בלשונית הגדרות."
+
+#: includes/class-fipop-help.php:190
+msgid ""
+"The texts are saved in the database of this site, for each form and each "
+"field. Contact Form 7 forms are not changed, except forms that you create "
+"with the form builder of this plugin."
+msgstr ""
+"הטקסטים נשמרים במסד הנתונים של האתר, לכל טופס ולכל שדה. הטפסים של Contact "
+"Form 7 אינם משתנים, מלבד טפסים שאתם יוצרים בבונה הטפסים של התוסף הזה."
+
+#: includes/class-fipop-help.php:191
+msgid ""
+"On the site, a small script finds the label of each chosen field and places "
+"the icon right after the last word of the label, so the icon stays on the "
+"same line as the label. The popup works with a mouse, a touch screen, a "
+"keyboard and a screen reader."
+msgstr ""
+"באתר, סקריפט קטן מוצא את התווית של כל שדה שנבחר ומציב את האייקון מיד אחרי "
+"המילה האחרונה בתווית, כך שהאייקון נשאר באותה שורה עם התווית. החלון הקופץ "
+"עובד עם עכבר, מסך מגע, מקלדת וקורא מסך."
+
+#: includes/class-fipop-help.php:192
+msgid ""
+"The plugin does not connect to any outside service and does not set cookies."
+msgstr "התוסף אינו מתחבר לשום שירות חיצוני ואינו שומר עוגיות (cookies)."
+
+#: includes/class-fipop-help.php:198
+msgid "Steps"
+msgstr "שלבים"
+
+#. translators: 1: step number, 2: step title.
+#: includes/class-fipop-help.php:208
+#, php-format
+msgid "Step %1$d: %2$s"
+msgstr "שלב %1$d: %2$s"
+
+#. translators: %s: step title.
+#: includes/class-fipop-help.php:238
+#, php-format
+msgid "Screenshot: %s"
+msgstr "צילום מסך: %s"
+
+#: includes/class-fipop-help.php:331
+msgid "File check"
+msgstr "בדיקת קבצים"
+
+#. translators: %s: version number.
+#: includes/class-fipop-help.php:334
+#, php-format
+msgid "Installed version: %s"
+msgstr "הגרסה המותקנת: %s"
+
+#. translators: 1: earlier version number, 2: date and time.
+#: includes/class-fipop-help.php:337
+#, php-format
+msgid "Updated from version %1$s on %2$s."
+msgstr "עודכן מגרסה %1$s בתאריך %2$s."
+
+#: includes/class-fipop-help.php:342
+msgid ""
+"The list checksums.json is missing or empty, so the files cannot be checked. "
+"Upload the complete ZIP file of the plugin again."
+msgstr ""
+"הרשימה checksums.json חסרה או ריקה, ולכן אי אפשר לבדוק את הקבצים. העלו שוב "
+"את קובץ ה-ZIP המלא של התוסף."
+
+#. translators: %d: number of files.
+#: includes/class-fipop-help.php:349
+#, php-format
+msgid "All %d file matches the MD5 list of this version."
+msgid_plural "All %d files match the MD5 list of this version."
+msgstr[0] "קובץ %d תואם לרשימת ה-MD5 של גרסה זו."
+msgstr[1] "כל %d הקבצים תואמים לרשימת ה-MD5 של גרסה זו."
+
+#. translators: 1: number of matching files, 2: number of files in the list.
+#: includes/class-fipop-help.php:352
+#, php-format
+msgid ""
+"%1$d of %2$d files match the MD5 list of this version. Upload the complete "
+"ZIP file of the plugin again and choose \"Replace current with uploaded\"."
+msgstr ""
+"%1$d מתוך %2$d קבצים תואמים לרשימת ה-MD5 של גרסה זו. העלו שוב את קובץ ה-ZIP "
+"המלא של התוסף ובחרו \"Replace current with uploaded\" (החלפת הגרסה הנוכחית)."
+
+#: includes/class-fipop-help.php:355
+msgid "Changed files (the MD5 is different):"
+msgstr "קבצים ששונו (ה-MD5 שונה):"
+
+#: includes/class-fipop-help.php:356
+msgid "Missing files:"
+msgstr "קבצים חסרים:"
+
+#: includes/class-fipop-help.php:357
+msgid "Extra files that are not part of this version:"
+msgstr "קבצים עודפים שאינם חלק מגרסה זו:"
+
+#. translators: %s: field label.
+#: includes/class-fipop-i18n.php:131
+#, php-format
+msgid "More information about %s"
+msgstr "מידע נוסף על %s"
+
+#: includes/class-fipop-i18n.php:132
+msgid "Close"
+msgstr "סגירה"
+
+#: includes/class-fipop-i18n.php:133
+msgid ""
+"Admin notice: the label and this icon did not fit on one line. See the "
+"plugin settings page."
+msgstr ""
+"הודעה למנהל: התווית והאייקון הזה לא נכנסו בשורה אחת. פרטים בעמוד ההגדרות של "
+"התוסף."
+
+#: includes/class-fipop-style.php:117
+msgid "Popup appearance"
+msgstr "מראה החלון הקופץ"
+
+#: includes/class-fipop-style.php:119
+msgid ""
+"These settings apply to every popup on the site. Leave a box empty to use "
+"the default look."
+msgstr ""
+"ההגדרות האלה חלות על כל החלונות הקופצים באתר. השאירו תיבה ריקה כדי להשתמש "
+"במראה ברירת המחדל."
+
+#: includes/class-fipop-style.php:125
+msgid "Popup background color"
+msgstr "צבע הרקע של החלון"
+
+#. translators: %s: default color code, such as #fffbcc.
+#: includes/class-fipop-style.php:132
+#, php-format
+msgid "A color code such as #ffffff. The default is %s (light yellow)."
+msgstr "קוד צבע, למשל ⁦#ffffff⁩. ברירת המחדל היא ⁦%s⁩ (צהוב בהיר)."
+
+#: includes/class-fipop-style.php:135
+msgid "CSS for the popup title"
+msgstr "CSS לכותרת החלון"
+
+#: includes/class-fipop-style.php:136
+msgid "CSS for the popup text"
+msgstr "CSS לטקסט החלון"
+
+#: includes/class-fipop-style.php:139
+msgid ""
+"Write CSS declarations only, separated by semicolons, without a selector or "
+"braces. Use color codes such as #333333. Declarations that WordPress does "
+"not allow in a style attribute, functions such as rgb() or url(), and quotes "
+"are removed when you save."
+msgstr ""
+"כתבו הצהרות CSS בלבד, מופרדות בנקודה-פסיק, בלי בורר ובלי סוגריים מסולסלים. "
+"השתמשו בקודי צבע, למשל ⁦#333333⁩. הצהרות שוורדפרס אינה מתירה במאפיין style, "
+"פונקציות כמו ⁦rgb()⁩ או ⁦url()⁩, ומירכאות, נמחקות בשמירה."
+
+#: includes/class-fipop-style.php:141
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+#: includes/class-fipop-style.php:144
+msgid "This is how the popup text looks with these settings."
+msgstr "כך ייראה טקסט החלון עם ההגדרות האלה."
+
+#: includes/class-fipop-style.php:147
+msgid "Save appearance"
+msgstr "שמירת המראה"
+
+#. translators: %s: example CSS declarations.
+#: includes/class-fipop-style.php:171
+#, php-format
+msgid "Example: %s"
+msgstr "דוגמה: %s"
